@@ -1,4 +1,3 @@
 The Caesar Cipher is an encryption/decryption method that shifts the alphabet.  For instance, if you have a cipher that shifts by 1, A would become B, B would become C, Z would wrap and become A.  To decrypt that cipher you simply shift by -1.  It is a very simple cipher that is easily broken
 
-Used function in order to splice the string into a list, ord it into a value, and shift it by user_shift. The tricky part of this code was getting the spaces to not change ASCII values, in order to do this, I simply set the list != [Space], did the shift to the ones that do not
-# ##  equal space, append them to a list, then append the [Space] afterward.
+Used function in order to splice the string into a list, ord it into a value, and shift it by user_shift. The tricky part of this code was getting the spaces to not change ASCII values, in order to do this, I simply set the list != [Space], did the shift to the ones that do not equal space, append them to a list, then append the [Space] afterward.
